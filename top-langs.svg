@@ -134,14 +134,14 @@
     <g class="stagger" style="animation-delay: 450ms">
       <circle cx="5" cy="6" r="5" fill="#f34b7d" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        C++ 66.84%
+        C++ 66.82%
       </text>
     </g>
   </g><g transform="translate(0, 32)">
     <g class="stagger" style="animation-delay: 600ms">
       <circle cx="5" cy="6" r="5" fill="#71b417" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Game Maker Language 12.19%
+        Game Maker Language 12.21%
       </text>
     </g>
   </g><g transform="translate(0, 64)">
@@ -173,8 +173,8 @@
        <g class="stagger" style="animation-delay: 600ms">
         <path
           data-testid="lang-donut"
-          size="66.85"
-          d="M 67.26878029615116 144.43283192650676 A 56.66666666666667 56.66666666666667 0 1 0 116.66666666666667 60"
+          size="66.83"
+          d="M 67.30371128229004 144.49488520165653 A 56.66666666666667 56.66666666666667 0 1 0 116.66666666666667 60"
           stroke="#f34b7d"
           fill="none"
           stroke-width="12">
@@ -184,8 +184,8 @@
        <g class="stagger" style="animation-delay: 700ms">
         <path
           data-testid="lang-donut"
-          size="12.19"
-          d="M 61.815878976813075 102.43633986389376 A 56.66666666666667 56.66666666666667 0 0 0 67.26878029615116 144.43283192650676"
+          size="12.21"
+          d="M 61.815878976813075 102.43633986389376 A 56.66666666666667 56.66666666666667 0 0 0 67.30371128229004 144.49488520165653"
           stroke="#71b417"
           fill="none"
           stroke-width="12">
