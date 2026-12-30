@@ -134,14 +134,14 @@
     <g class="stagger" style="animation-delay: 450ms">
       <circle cx="5" cy="6" r="5" fill="#dd1100" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Wolfram Language 58.19%
+        Wolfram Language 58.16%
       </text>
     </g>
   </g><g transform="translate(0, 32)">
     <g class="stagger" style="animation-delay: 600ms">
       <circle cx="5" cy="6" r="5" fill="#f34b7d" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        C++ 29.12%
+        C++ 29.14%
       </text>
     </g>
   </g><g transform="translate(0, 64)">
@@ -173,8 +173,8 @@
        <g class="stagger" style="animation-delay: 600ms">
         <path
           data-testid="lang-donut"
-          size="58.19"
-          d="M 88.77643880108253 165.99461311406003 A 56.66666666666667 56.66666666666667 0 1 0 116.66666666666667 60"
+          size="58.17"
+          d="M 88.83844813167681 166.0296220510433 A 56.66666666666667 56.66666666666667 0 1 0 116.66666666666667 60"
           stroke="#dd1100"
           fill="none"
           stroke-width="12">
@@ -184,8 +184,8 @@
        <g class="stagger" style="animation-delay: 700ms">
         <path
           data-testid="lang-donut"
-          size="29.12"
-          d="M 76.12179861725298 77.07847668572988 A 56.66666666666667 56.66666666666667 0 0 0 88.77643880108253 165.99461311406003"
+          size="29.14"
+          d="M 76.12179861725298 77.07847668572988 A 56.66666666666667 56.66666666666667 0 0 0 88.83844813167681 166.0296220510433"
           stroke="#f34b7d"
           fill="none"
           stroke-width="12">
